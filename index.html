@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicio 4 - Drag & Drop de Imágenes</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <hr>
+  <h2>
+    Desarrollar un script que permita arrastrar y soltar imágenes que se abrirán en el interior de las zonas definidas. 
+    Si realizo dicha acción fuera de esas zonas, se debe cancelar el evento automático correspondiente.
+    Así mismo, cada una de estas zonas permitirá seleccionar las recursos desde el file system.
+    Los archivos de imagen deberán estar en la misma carpeta del proyecto.
+  </h2>
+  <hr>
+
+  
+  <input id="file-zona-1" class="file-input" type="file" accept="image/*">
+  <div class="dropzone" data-for="file-zona-1" tabindex="0" aria-label="Zona 1">
+    <label for="file-zona-1">Zona1: Arrastrá y Soltá</label>
+  </div>
+
+  
+  <input id="file-zona-2" class="file-input" type="file" accept="image/*">
+  <div class="dropzone" data-for="file-zona-2" tabindex="0" aria-label="Zona 2">
+    <label for="file-zona-2">Zona2: Arrastrá y Soltá</label>
+  </div>
+
+  
+  <input id="file-zona-3" class="file-input" type="file" accept="image/*">
+  <div class="dropzone" data-for="file-zona-3" tabindex="0" aria-label="Zona 3">
+    <label for="file-zona-3">Zona3: Arrastrá y Soltá</label>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
